@@ -12,7 +12,7 @@ Tiếp nhận tin nhắn → Xem lịch sử trao đổi → Chuyển người p
 
 ## Bắt đầu
 
-Xem [Quick start](#quick-start) để chạy dịch vụ và cấu hình kênh thử nghiệm.
+Xem [Local development](#local-development) để chạy dịch vụ và cấu hình kênh thử nghiệm.
 
 ## Cấu trúc chính
 
