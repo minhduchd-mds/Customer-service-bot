@@ -1,4 +1,26 @@
-# Customer Service Bot — Bot Hub
+# Bot Hub
+
+Quản lý hội thoại đa kênh và chuyển tiếp cho nhân viên.
+
+**Web · Desktop · Docker**　·　[Trang dự án](https://minhduchd-mds.github.io/bot-hub/)　·　[CI](https://github.com/minhduchd-mds/Customer-service-bot/actions)
+
+## Trải nghiệm chính
+
+Tiếp nhận tin nhắn → Xem lịch sử trao đổi → Chuyển người phụ trách.
+
+> Kết nối dịch vụ thật cần cấu hình nhà cung cấp.
+
+## Bắt đầu
+
+Xem [Quick start](#quick-start) để chạy dịch vụ và cấu hình kênh thử nghiệm.
+
+## Cấu trúc chính
+
+[`src/`](src/)　·　[`desktop/`](desktop/)　·　[`tests/`](tests/)
+
+---
+
+## Tài liệu kỹ thuật
 
 Self-hosted omnichannel customer-service platform for Windows, Docker/VPS and a Vercel-hosted management console.
 
