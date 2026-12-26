@@ -133,6 +133,8 @@ export function deploymentEnv(profile) {
     `PUBLIC_BASE_URL=${publicBaseUrl}`,
     `BOT_DOMAIN=${botDomain || ''}`,
     `N8N_DOMAIN=${n8nDomain || ''}`,
+    '# Docker Compose with PostgreSQL requires a unique password. Replace the placeholder before deployment.',
+    'POSTGRES_PASSWORD=<generate-a-long-random-secret>',
     'CONVERSATION_DB_FILE=/app/data/state/conversations.sqlite',
     'AI_CONNECTION_STORE_FILE=/app/data/state/ai-connections.json',
     'CREDENTIAL_VAULT_FILE=/app/data/state/credentials.json',
