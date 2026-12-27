@@ -1,14 +1,23 @@
 # Bot Hub
 
-Quản lý hội thoại đa kênh và chuyển tiếp cho nhân viên.
+Một workspace điều phối bot đa kênh, tự động hóa hội thoại và chuyển giao cho nhân viên. Được thiết kế để tự lưu trữ.
 
 **Web · Desktop · Docker**　·　[Trang dự án](https://minhduchd-mds.github.io/bot-hub/)　·　[CI](https://github.com/minhduchd-mds/Customer-service-bot/actions)
 
 ## Trải nghiệm chính
 
-Tiếp nhận tin nhắn → Xem lịch sử trao đổi → Chuyển người phụ trách.
+Tạo bot → Kết nối kênh → Dạy bot → Kiểm thử → Vận hành trong Inbox.
 
-> Kết nối dịch vụ thật cần cấu hình nhà cung cấp.
+| Bề mặt | Trải nghiệm |
+| --- | --- |
+| Bots | Thiết lập mục đích, AI / Scenario / Hybrid, kênh và kiến thức |
+| Conversations | Hộp thư, lịch sử hội thoại, bàn giao nhân viên |
+| Operations | Quản lý sức khỏe runtime, triển khai và khôi phục |
+| Web Widget | Nhúng chat trên website đã được cấp quyền |
+
+> Trang dự án là showcase, không phải runtime đang kết nối dữ liệu khách hàng. Các kênh Telegram, Messenger, Zalo OA, TikTok và Web Chat cần thiết lập quyền và xác minh riêng.
+
+[Thiết kế & bằng chứng sản phẩm](DESIGN.md)
 
 ## Bắt đầu
 
